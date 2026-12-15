@@ -3,420 +3,393 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Littlewoods Butchers · Heaton Chapel, Stockport · Since 1964</title>
-<meta name="description" content="Family butchers on School Lane, Heaton Chapel since 1964. Local, free range, traceable meat from the Cheshire plains. Whole-carcass butchery, native breeds, sausages, pies and Christmas orders.">
+<title>Littlewoods Butchers, Heaton Chapel · Est. 1964</title>
+<meta name="description" content="Family butchers on School Lane, Heaton Chapel since 1964. Whole carcasses from Cheshire and Lancashire farms, dry-aged on the bone and butchered in the shop.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "ButcherShop",
-  "name": "Littlewoods Butchers",
-  "foundingDate": "1964",
-  "telephone": "+441614321070",
-  "email": "contact@littlewoodsbutchers.co.uk",
-  "address": {"@type": "PostalAddress","streetAddress": "5 School Lane","addressLocality": "Heaton Chapel, Stockport","postalCode": "SK4 5DE","addressCountry": "GB"},
-  "openingHoursSpecification": [
-    {"@type": "OpeningHoursSpecification","dayOfWeek": ["Tuesday","Wednesday","Thursday","Friday"],"opens": "09:00","closes": "15:00"},
-    {"@type": "OpeningHoursSpecification","dayOfWeek": "Saturday","opens": "09:00","closes": "13:00"}
-  ]
-}
+{"@context":"https://schema.org","@type":"ButcherShop","name":"Littlewoods Butchers","foundingDate":"1964","telephone":"+441614321070","email":"contact@littlewoodsbutchers.co.uk",
+"address":{"@type":"PostalAddress","streetAddress":"5 School Lane","addressLocality":"Heaton Chapel, Stockport","addressRegion":"Cheshire","postalCode":"SK4 5DE","addressCountry":"GB"},
+"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"15:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"09:00","closes":"13:00"}],
+"sameAs":["https://www.instagram.com/littlewoodsbutchers/","https://www.facebook.com/LittlewoodsButchersHeatonChapel","https://x.com/Littlewoods_HC"]}
 </script>
 <style>
-:root{
-  --oxblood:#6b1a1f; --oxblood-dark:#4a1014; --cream:#f7f1e6; --paper:#fffaf1;
-  --ink:#231a17; --muted:#6d5f57; --brass:#b08a3e; --green:#2f5d3a; --line:#e4d8c4;
-  --serif:"Fraunces",Georgia,"Times New Roman",serif; --sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-}
+:root{--paper:#f6f5f1;--white:#fff;--ink:#161514;--soft:#55524d;--rule:#d9d6cf;--red:#8c1c1c;
+  --display:"Jost","Futura","Century Gothic",system-ui,sans-serif;--body:"Source Serif 4",Georgia,serif}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--cream);line-height:1.6;font-size:17px}
-img,svg{max-width:100%;display:block}
-a{color:var(--oxblood)}
-.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
-h1,h2,h3{font-family:var(--serif);line-height:1.1;margin:0 0 .5em;letter-spacing:-.01em}
-h2{font-size:clamp(1.9rem,4.5vw,2.8rem);color:var(--oxblood-dark)}
-h3{font-size:1.25rem}
-.eyebrow{font-size:.78rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--brass);margin:0 0 .6em}
-section{padding:72px 0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:18px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--red)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+.label{font-family:var(--display);font-weight:500;font-size:.74rem;letter-spacing:.22em;text-transform:uppercase}
+h1,h2,h3{font-family:var(--display);font-weight:300;text-transform:uppercase;letter-spacing:.08em;line-height:1.15;margin:0}
+p{margin:0 0 1em}
 
-/* demo notice */
-.demo-bar{background:#1d1917;color:#f3e9d8;font-size:.82rem;text-align:center;padding:8px 16px}
-.demo-bar strong{color:#f5c869}
-.check{border-bottom:2px dotted #c9961a;cursor:help;background:rgba(245,200,105,.18);padding:0 2px;border-radius:2px}
-.check-note{display:inline-block;font-size:.72rem;font-weight:600;background:#f5c869;color:#3a2a05;border-radius:99px;padding:1px 8px;margin-left:6px;vertical-align:middle;letter-spacing:.02em}
+.concept{font-family:var(--display);font-size:.72rem;letter-spacing:.06em;text-align:center;padding:7px 12px;background:#e9e7e1;color:var(--soft)}
 
-/* header */
-header.site{position:sticky;top:0;z-index:20;background:rgba(247,241,230,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--oxblood-dark)}
-.brand-mark{width:40px;height:40px}
-.brand-name{font-family:var(--serif);font-weight:800;font-size:1.2rem;line-height:1}
-.brand-name small{display:block;font-family:var(--sans);font-weight:500;font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-top:3px}
-.nav ul{display:none;list-style:none;margin:0;padding:0;gap:26px}
-.nav ul a{text-decoration:none;color:var(--ink);font-weight:500;font-size:.95rem}
-.nav ul a:hover{color:var(--oxblood)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:600;text-decoration:none;border-radius:999px;padding:13px 22px;font-size:1rem;transition:transform .15s,background .15s;border:2px solid transparent}
-.btn:active{transform:scale(.97)}
-.btn-primary{background:var(--oxblood);color:#fff}
-.btn-primary:hover{background:var(--oxblood-dark)}
-.btn-ghost{border-color:currentColor;color:var(--oxblood)}
-.btn-light{background:var(--cream);color:var(--oxblood-dark)}
-.btn-sm{padding:9px 16px;font-size:.9rem}
-@media(max-width:520px){.hide-sm{display:none}.brand-name small{letter-spacing:.1em}}
-@media(min-width:860px){.nav ul{display:flex}}
+/* top bar */
+.topbar{border-bottom:1px solid var(--rule);font-family:var(--display);font-size:.82rem;letter-spacing:.04em}
+.topbar .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 18px;padding-top:9px;padding-bottom:9px}
+.topbar a{text-decoration:none}
+#status::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#999;margin-right:8px;vertical-align:1px}
+#status.open::before{background:#2e7d32}
+.topbar .addr{display:none}
+@media(min-width:760px){.topbar .addr{display:inline}}
+
+/* masthead */
+.masthead{text-align:center;padding:34px 0 0}
+.masthead img{width:min(400px,78vw);margin:0 auto}
+nav.main{margin-top:26px;border-top:1px solid var(--ink);border-bottom:1px solid var(--rule)}
+nav.main ul{list-style:none;margin:0 auto;padding:0;display:flex;gap:0;overflow-x:auto;scrollbar-width:none;justify-content:flex-start;max-width:1180px}
+nav.main ul::-webkit-scrollbar{display:none}
+nav.main a{display:block;padding:13px 16px;font-family:var(--display);font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;white-space:nowrap}
+@media(min-width:900px){nav.main ul{justify-content:center}}
 
 /* hero */
-.hero{background:var(--oxblood);color:var(--cream);position:relative;overflow:hidden;padding:56px 0 64px}
-.hero::before{content:"";position:absolute;inset:0;background:
-  radial-gradient(circle at 85% 20%,rgba(255,255,255,.08),transparent 45%),
-  repeating-linear-gradient(90deg,rgba(255,255,255,.035) 0 2px,transparent 2px 120px);pointer-events:none}
-.hero-grid{display:grid;gap:40px;align-items:center;position:relative}
-.hero h1{font-size:clamp(2.6rem,8vw,4.6rem);font-weight:800;color:#fff}
-.hero h1 em{font-style:italic;font-weight:500;color:#f2d7a6}
-.hero p.lead{font-size:1.15rem;max-width:34em;color:#f1e4cf;margin:0 0 28px}
-.hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
-.open-pill{display:inline-flex;align-items:center;gap:8px;background:rgba(0,0,0,.22);border:1px solid rgba(255,255,255,.18);border-radius:99px;padding:6px 14px;font-size:.88rem;margin-bottom:22px}
-.dot{width:9px;height:9px;border-radius:50%;background:#9aa;box-shadow:0 0 0 3px rgba(255,255,255,.12)}
-.dot.open{background:#6fdc8c}.dot.closed{background:#ff8a7a}
-.badge-wrap{display:flex;justify-content:center}
-.badge{width:min(320px,80vw);color:#f2d7a6}
-@media(min-width:860px){.hero{padding:88px 0 96px}.hero-grid{grid-template-columns:1.3fr .9fr}}
+.hero{padding:34px 0 0}
+.hero figure{margin:0;background:var(--white)}
+.hero figcaption{font-size:.85rem;color:var(--soft);padding:10px 0 0;font-style:italic}
+.intro{display:grid;gap:26px;padding:44px 0 60px;border-bottom:1px solid var(--rule)}
+.intro .lede{font-size:clamp(1.45rem,3.2vw,2.1rem);line-height:1.35;margin:0;font-weight:400}
+.intro .side{color:var(--soft)}
+@media(min-width:900px){.intro{grid-template-columns:2fr 1fr;gap:70px}}
 
-/* trust strip */
-.strip{background:var(--paper);border-bottom:1px solid var(--line)}
-.strip ul{list-style:none;margin:0;padding:18px 20px;display:grid;grid-template-columns:repeat(2,1fr);gap:14px 20px;font-size:.92rem;font-weight:500}
-.strip li{display:flex;gap:10px;align-items:center}
-.strip svg{width:22px;height:22px;flex:none;color:var(--oxblood)}
-@media(min-width:860px){.strip ul{grid-template-columns:repeat(4,1fr)}}
+.facts{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--rule)}
+.facts div{padding:22px 16px 22px 0}
+.facts b{display:block;font-family:var(--display);font-weight:300;font-size:1.7rem;letter-spacing:.04em;line-height:1.1;margin-bottom:4px}
+.facts span{font-size:.92rem;color:var(--soft)}
+@media(min-width:900px){.facts{grid-template-columns:repeat(4,1fr)}.facts div+div{padding-left:22px;border-left:1px solid var(--rule)}}
+@media(max-width:899px){.facts div:nth-child(even){padding-left:16px;border-left:1px solid var(--rule)}.facts div:nth-child(-n+2){border-bottom:1px solid var(--rule)}}
 
-/* christmas */
-.xmas{background:var(--green);color:#f1ead9;padding:48px 0}
-.xmas .inner{display:grid;gap:22px;align-items:center}
-.xmas h2{color:#fff;margin-bottom:.3em}
-.xmas p{margin:0;color:#dfe8d9}
-@media(min-width:860px){.xmas .inner{grid-template-columns:1.6fr auto}}
+/* counter */
+.counter-head{padding:70px 0 10px;display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:10px}
+.counter-head h2{font-size:clamp(1.8rem,4vw,2.6rem)}
+.item{display:grid;gap:22px;padding:40px 0;border-top:1px solid var(--rule)}
+.item figure{margin:0;background:var(--white)}
+.item .num{font-family:var(--display);font-size:.8rem;letter-spacing:.2em;color:var(--soft)}
+.item h3{font-size:clamp(1.6rem,3.5vw,2.2rem);margin:6px 0 14px}
+.item .source{font-family:var(--display);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-bottom:14px}
+.item ul{padding-left:1.1em;margin:0}
+@media(min-width:900px){
+  .item{grid-template-columns:1.25fr 1fr;gap:56px;align-items:center}
+  .item.flip figure{order:2}
+}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pair img{width:100%;aspect-ratio:4/3;object-fit:cover}
 
-/* products */
-.products-grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));margin-top:32px}
-.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:8px;transition:transform .2s,box-shadow .2s}
-.card:hover{transform:translateY(-3px);box-shadow:0 12px 30px -12px rgba(74,16,20,.25)}
-.card .icon{width:46px;height:46px;border-radius:12px;background:var(--cream);display:grid;place-items:center;color:var(--oxblood)}
-.card .icon svg{width:28px;height:28px}
-.card h3{margin:6px 0 0;color:var(--oxblood-dark)}
-.card p{margin:0;color:var(--muted);font-size:.95rem}
-.card .tag{font-size:.75rem;font-weight:600;color:var(--green);text-transform:uppercase;letter-spacing:.08em;margin-top:auto;padding-top:8px}
-
-/* story */
-.story{background:var(--paper)}
-.story-grid{display:grid;gap:40px}
-.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
-.timeline li{position:relative;padding:0 0 26px 26px}
-.timeline li::before{content:"";position:absolute;left:-8px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--paper);border:3px solid var(--oxblood)}
-.timeline b{font-family:var(--serif);font-size:1.4rem;color:var(--oxblood);display:block;line-height:1.2}
-blockquote{margin:28px 0 0;padding:24px 26px;background:var(--cream);border-left:4px solid var(--brass);border-radius:0 12px 12px 0;font-family:var(--serif);font-size:1.3rem;line-height:1.4;color:var(--oxblood-dark)}
-blockquote cite{display:block;font-family:var(--sans);font-style:normal;font-size:.88rem;color:var(--muted);margin-top:10px}
-@media(min-width:860px){.story-grid{grid-template-columns:1.1fr .9fr;gap:64px}}
+.small-items{display:grid;gap:0;border-top:1px solid var(--rule)}
+.small-items article{padding:34px 0;border-bottom:1px solid var(--rule)}
+.small-items h3{font-size:1.5rem;margin:6px 0 12px}
+@media(min-width:900px){.small-items{grid-template-columns:1fr 1fr}.small-items article:nth-child(odd){padding-right:40px;border-right:1px solid var(--rule)}.small-items article:nth-child(even){padding-left:40px}}
 
 /* press */
-.press{display:grid;gap:16px;margin-top:28px}
-.press-item{background:var(--oxblood-dark);color:#f1e4cf;border-radius:16px;padding:26px}
-.press-item q{font-family:var(--serif);font-size:1.35rem;line-height:1.35;color:#fff;display:block;quotes:"“" "”"}
-.press-item span{display:block;margin-top:14px;font-size:.88rem;opacity:.85}
-.press-item.light{background:var(--paper);color:var(--ink);border:1px solid var(--line)}
-.press-item.light q{color:var(--oxblood-dark)}
-@media(min-width:860px){.press{grid-template-columns:1.3fr 1fr 1fr}}
+.press{background:var(--ink);color:#eeebe4;padding:80px 0;margin-top:70px}
+.press blockquote{margin:0;font-size:clamp(1.5rem,3.6vw,2.4rem);line-height:1.3;max-width:24em}
+.press cite{display:block;margin-top:20px;font-style:normal;font-family:var(--display);font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;color:#b9b4aa}
+.press .notes{display:grid;gap:24px;margin-top:56px;padding-top:30px;border-top:1px solid #3a3835;font-size:1rem;color:#cfcac0}
+.press .notes b{display:block;font-family:var(--display);font-weight:400;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;color:#fff;margin-bottom:6px}
+@media(min-width:900px){.press .notes{grid-template-columns:repeat(3,1fr);gap:40px}}
 
-/* trade */
-.trade{background:var(--ink);color:#e9dfcf}
-.trade h2{color:#fff}
-.trade-grid{display:grid;gap:28px;align-items:center}
-.trade ul{margin:0;padding-left:1.1em}
-@media(min-width:860px){.trade-grid{grid-template-columns:1.2fr 1fr}}
+/* trade + christmas */
+.duo{display:grid;gap:0;border-bottom:1px solid var(--rule)}
+.duo > div{padding:56px 0}
+.duo h2{font-size:1.7rem;margin-bottom:16px}
+@media(min-width:900px){.duo{grid-template-columns:1fr 1fr}.duo>div:first-child{padding-right:50px;border-right:1px solid var(--rule)}.duo>div+div{padding-left:50px}}
 
 /* visit */
-.visit-grid{display:grid;gap:24px;margin-top:28px}
-.panel{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:26px}
-table.hours{width:100%;border-collapse:collapse;font-size:1rem}
-table.hours td{padding:9px 0;border-bottom:1px solid var(--line)}
-table.hours td:last-child{text-align:right;font-variant-numeric:tabular-nums}
-table.hours tr.today td{font-weight:700;color:var(--oxblood)}
-table.hours tr.closed td:last-child{color:var(--muted)}
-.contact-list{list-style:none;margin:0 0 20px;padding:0;display:grid;gap:14px}
-.contact-list li{display:flex;gap:12px;align-items:flex-start}
-.contact-list svg{width:22px;height:22px;flex:none;color:var(--oxblood);margin-top:3px}
-.map{border:0;width:100%;height:260px;border-radius:12px;background:var(--line)}
-@media(min-width:860px){.visit-grid{grid-template-columns:1fr 1fr 1.2fr}}
+.visit{padding:70px 0}
+.visit h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:30px}
+.visit-grid{display:grid;gap:44px}
+table.hours{width:100%;border-collapse:collapse}
+table.hours td{padding:9px 0;border-bottom:1px solid var(--rule)}
+table.hours td+td{text-align:right;font-variant-numeric:tabular-nums}
+table.hours tr.today td{font-weight:600}
+table.hours tr.today td:first-child::after{content:" · today";font-weight:400;color:var(--soft);font-size:.85em}
+.visit address{font-style:normal;margin-bottom:18px}
+.btn{display:inline-block;font-family:var(--display);font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;padding:14px 22px;border:1px solid var(--ink);background:var(--ink);color:#fff}
+.btn:hover{background:var(--red);border-color:var(--red);color:#fff}
+.btn.outline{background:transparent;color:var(--ink)}
+.btn.outline:hover{color:#fff}
+form{display:grid;gap:12px}
+label{font-family:var(--display);font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;display:grid;gap:5px}
+input,textarea{font:inherit;font-size:1rem;padding:11px 12px;border:1px solid var(--rule);background:var(--white);color:var(--ink);border-radius:0}
+input:focus,textarea:focus{outline:2px solid var(--ink);outline-offset:-1px}
+@media(min-width:900px){.visit-grid{grid-template-columns:1fr 1fr 1.1fr}}
 
-/* footer */
-footer{background:var(--oxblood-dark);color:#e8d6bd;padding:44px 0 110px;font-size:.92rem}
-footer .cols{display:grid;gap:24px}
+.recipes{border-top:1px solid var(--rule);padding:34px 0;display:flex;flex-wrap:wrap;gap:8px 26px;align-items:baseline}
+.recipes a{font-size:1.05rem}
+
+footer{background:var(--ink);color:#cfcac0;padding:50px 0 100px;font-size:.95rem}
+footer .row{display:grid;gap:26px;align-items:start}
+footer img{width:220px}
 footer a{color:#fff}
-.socials{display:flex;gap:12px;margin-top:10px}
-.socials a{width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.1);display:grid;place-items:center}
-.socials svg{width:20px;height:20px;color:#fff}
-.legal{margin-top:28px;padding-top:18px;border-top:1px solid rgba(255,255,255,.15);font-size:.8rem;opacity:.75}
-@media(min-width:860px){footer{padding-bottom:44px}footer .cols{grid-template-columns:2fr 1fr 1fr}}
+footer .social{display:flex;gap:18px;font-family:var(--display);font-size:.8rem;letter-spacing:.16em;text-transform:uppercase}
+footer .fine{margin-top:36px;font-size:.8rem;color:#8d887f}
+@media(min-width:900px){footer{padding-bottom:50px}footer .row{grid-template-columns:1.2fr 1fr 1fr}}
 
-/* sticky mobile action bar */
-.action-bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:var(--paper);border-top:1px solid var(--line);box-shadow:0 -8px 24px -12px rgba(0,0,0,.25)}
-.action-bar .btn{padding:12px}
-@media(min-width:860px){.action-bar{display:none}}
-:focus-visible{outline:3px solid var(--brass);outline-offset:2px}
-@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.callbar{position:fixed;left:0;right:0;bottom:0;display:grid;grid-template-columns:1fr 1fr;z-index:10;font-family:var(--display);font-size:.8rem;letter-spacing:.16em;text-transform:uppercase}
+.callbar a{text-decoration:none;text-align:center;padding:16px 8px calc(16px + env(safe-area-inset-bottom));background:var(--ink);color:#fff}
+.callbar a+a{background:var(--white);color:var(--ink);border-top:1px solid var(--ink)}
+@media(min-width:900px){.callbar{display:none}}
+:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 
-<div class="demo-bar" role="note">
-  <strong>Demo concept</strong> — an unofficial redesign idea, not Littlewoods’ live site. Highlighted <span class="check">dotted text</span> is a guess to confirm with the shop.
+<div class="concept">Concept redesign, not the official Littlewoods website. Text and photos come from the shop’s current site.</div>
+
+<div class="topbar">
+  <div class="wrap">
+    <span id="status">Tue–Fri 9–3 · Sat 9–1</span>
+    <span class="addr">5 School Lane, Heaton Chapel, Stockport SK4 5DE</span>
+    <a href="tel:+441614321070">0161 432 1070</a>
+  </div>
 </div>
 
-<header class="site">
-  <div class="wrap nav">
-    <a class="brand" href="#top" aria-label="Littlewoods Butchers, home">
-      <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="#6b1a1f"/><circle cx="24" cy="24" r="19" fill="none" stroke="#f2d7a6" stroke-width="1.2"/><text x="24" y="30.5" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="19" fill="#fff">L</text></svg>
-      <span class="brand-name">Littlewoods<small>Butchers · Est. 1964</small></span>
-    </a>
+<header class="masthead">
+  <a href="#top" aria-label="Littlewoods Butchers, Est. 1964"><img src="img/logo.png" alt="Littlewoods Butchers, Est. 1964" width="957" height="214"></a>
+  <nav class="main" aria-label="Sections">
     <ul>
-      <li><a href="#meat">Our meat</a></li>
-      <li><a href="#story">Our story</a></li>
-      <li><a href="#trade">Trade</a></li>
-      <li><a href="#visit">Visit</a></li>
+      <li><a href="#beef">Beef</a></li>
+      <li><a href="#pork">Pork</a></li>
+      <li><a href="#lamb">Lamb</a></li>
+      <li><a href="#chicken">Chicken</a></li>
+      <li><a href="#sausages">Sausages</a></li>
+      <li><a href="#pies">Pies</a></li>
+      <li><a href="#cheese">Cheese</a></li>
+      <li><a href="#charcuterie">Charcuterie</a></li>
+      <li><a href="#visit">Visit &amp; contact</a></li>
     </ul>
-    <a class="btn btn-primary btn-sm" href="tel:+441614321070">Call<span class="hide-sm">&nbsp;0161 432 1070</span></a>
-  </div>
+  </nav>
 </header>
 
 <main id="top">
-<section class="hero">
-  <div class="wrap hero-grid">
-    <div>
-      <div class="open-pill" id="openPill"><span class="dot" id="openDot"></span><span id="openText">Tue–Fri 9–3 · Sat 9–1</span></div>
-      <h1>Proper butchery,<br><em>since 1964.</em></h1>
-      <p class="lead">A family butchers on School Lane, Heaton Chapel. Local, free range, naturally reared meat from small farms on the Cheshire plains, butchered by hand from the whole carcass.</p>
-      <div class="ctas">
-        <a class="btn btn-light" href="#visit">Opening hours &amp; directions</a>
-        <a class="btn btn-ghost" style="color:#fff" href="#christmas">Christmas orders</a>
-      </div>
-    </div>
-    <div class="badge-wrap" aria-hidden="true">
-      <svg class="badge" viewBox="0 0 300 300">
-        <defs><path id="circ" d="M150,150 m-112,0 a112,112 0 1,1 224,0 a112,112 0 1,1 -224,0"/></defs>
-        <circle cx="150" cy="150" r="140" fill="none" stroke="currentColor" stroke-width="2"/>
-        <circle cx="150" cy="150" r="128" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="2 5"/>
-        <text font-family="Inter,sans-serif" font-size="15" font-weight="600" letter-spacing="5" fill="currentColor"><textPath href="#circ" startOffset="0">HEATON CHAPEL · STOCKPORT · FAMILY BUTCHERS · </textPath></text>
-        <circle cx="150" cy="150" r="88" fill="rgba(0,0,0,.18)"/>
-        <!-- simple steer head -->
-        <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M112 118c-14-4-22-14-24-26 10 8 20 10 30 9"/>
-          <path d="M188 118c14-4 22-14 24-26-10 8-20 10-30 9"/>
-          <path d="M118 112c6-8 18-12 32-12s26 4 32 12l-6 40c-2 14-12 26-26 26s-24-12-26-26z"/>
-          <ellipse cx="150" cy="170" rx="16" ry="9"/>
-        </g>
-        <text x="150" y="214" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-size="30" font-weight="800" fill="#fff">EST. 1964</text>
-      </svg>
-    </div>
-  </div>
-</section>
+<div class="wrap">
+  <section class="hero">
+    <figure>
+      <picture>
+        <source media="(max-width:700px)" srcset="img/pork-butchered-800.jpg">
+        <img src="img/pork-butchered-1600.jpg" alt="A whole free-range pig broken down into primal cuts on a wooden butcher’s block" width="1600" height="760" fetchpriority="high">
+      </picture>
+    </figure>
+  </section>
 
-<div class="strip">
-  <ul class="wrap">
-    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Sourced mainly from the Cheshire plains</li>
-    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12l5 5L20 6"/></svg>Free range &amp; fully traceable</li>
-    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3 6 6 1-4.5 4.5L18 20l-6-3-6 3 1.5-6.5L3 9l6-1z"/></svg>In The Observer’s favourite UK food shops</li>
-    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg>100+ years’ combined experience</li>
-  </ul>
+  <section class="intro">
+    <p class="lede">We buy whole carcasses from farms we know, hang them on the bone, and butcher everything here on School Lane. It’s how we’ve worked since 1964.</p>
+    <div class="side">
+      <p>Our meat is local, free range, naturally reared and traceable, mostly from the Cheshire plains. Because we buy whole animals, we can cut exactly what you want, and we’re always happy to talk you through cuts and cooking.</p>
+      <p>Between us we have over a hundred years behind the counter, and we still train our apprentices in-house.</p>
+    </div>
+  </section>
+
+  <div class="facts">
+    <div><b>1964</b><span>Family butchers on School Lane</span></div>
+    <div><b>Whole carcass</b><span>Bought in weekly, butchered here</span></div>
+    <div><b>On the bone</b><span>Beef dry-aged for 3 to 5 weeks</span></div>
+    <div><b>In-house</b><span>Pies, sausages, pâté and rillettes</span></div>
+  </div>
+
+  <div class="counter-head">
+    <h2>On the counter</h2>
+    <span class="label" style="color:var(--soft)">Ask us for anything you don’t see</span>
+  </div>
+
+  <article class="item" id="beef">
+    <figure><img src="img/beef-rib-1600.jpg" srcset="img/beef-rib-800.jpg 800w, img/beef-rib-1600.jpg 1600w" sizes="(min-width:900px) 640px, 100vw" alt="A rib of beef on the block" width="1600" height="780" loading="lazy"></figure>
+    <div>
+      <span class="num">01</span>
+      <h3>Beef</h3>
+      <p class="source">Cheshire &amp; Lancashire farms</p>
+      <p>Hereford × Aberdeen Angus, free ranging, reared outdoors and grass fed. We dry-age it on the bone for around three to five weeks.</p>
+      <p>We take in whole carcasses every week, so there’s always more than steaks and mince: oxtail, short ribs, bavette, brisket. Just ask.</p>
+    </div>
+  </article>
+
+  <article class="item flip" id="pork">
+    <figure class="pair">
+      <img src="img/pork-whole-800.jpg" alt="A whole pig on the block before butchering" width="800" height="403" loading="lazy">
+      <img src="img/pork-pies-800.jpg" alt="A tray of freshly baked pork pies" width="800" height="474" loading="lazy">
+    </figure>
+    <div>
+      <span class="num">02</span>
+      <h3>Pork</h3>
+      <p class="source">The Mercer family, Staffordshire</p>
+      <p>Large White × Landrace pigs, born outdoors and free to root and wallow. The Mercers have reared pigs since the 1930s and work with the RSPB and Natural England to bring back habitat and wild birds. Their pork has won taste awards.</p>
+      <p>We use the whole pig: cheeks, shoulder and neck for sausages, trotters for the jelly in our pork pies. Try the loin with belly on for porchetta, or shoulder for a slow-roast pulled pork.</p>
+    </div>
+  </article>
+
+  <article class="item" id="lamb">
+    <figure><img src="img/lamb-cuts-1600.jpg" srcset="img/lamb-cuts-800.jpg 800w, img/lamb-cuts-1600.jpg 1600w" sizes="(min-width:900px) 640px, 100vw" alt="A lamb broken down into legs, racks, shoulder and chops" width="1600" height="806" loading="lazy"></figure>
+    <div>
+      <span class="num">03</span>
+      <h3>Lamb</h3>
+      <p class="source">Suffolk lamb, Cheshire &amp; Lancashire</p>
+      <p>Outdoor reared and free range. Our Cheshire lambs graze the plains and our Lancashire lambs the moorland heather, and we mature them on the bone for about a week.</p>
+      <p>It changes with the seasons: delicate in spring, richer and earthier through summer, and robust by autumn and winter, which is just right for slow roasting and braising.</p>
+    </div>
+  </article>
+
+  <article class="item flip" id="chicken">
+    <figure><img src="img/chicken-1600.jpg" srcset="img/chicken-800.jpg 800w, img/chicken-1600.jpg 1600w" sizes="(min-width:900px) 640px, 100vw" alt="A whole chicken next to jointed legs, wings and breasts" width="1600" height="808" loading="lazy"></figure>
+    <div>
+      <span class="num">04</span>
+      <h3>Chicken</h3>
+      <p class="source">Slow-grown &amp; free range</p>
+      <p>Our slow-maturing barn-reared hens build up a layer of fat under the skin, which means crisp skin and juicy thighs. They’re great roasted or in a casserole.</p>
+      <p>Our free-range birds come from the Mercer family. Reared outdoors, they have a fuller flavour and slightly darker meat. The Mercers also raise our free-range cockerels for Christmas, New Year and Easter.</p>
+    </div>
+  </article>
+
+  <article class="item" id="sausages">
+    <figure><img src="img/sausages-1600.jpg" srcset="img/sausages-800.jpg 800w, img/sausages-1600.jpg 1600w" sizes="(min-width:900px) 640px, 100vw" alt="Six coils of handmade sausages on the block" width="1600" height="796" loading="lazy"></figure>
+    <div>
+      <span class="num">05</span>
+      <h3>Sausages</h3>
+      <p class="source">Handmade with our own meat</p>
+      <ul>
+        <li>Cumberland with sage and black pepper</li>
+        <li>Pork, apple and cider</li>
+        <li>Spicy lamb merguez</li>
+        <li>Venison and red wine</li>
+        <li>Traditional pork, salt and pepper</li>
+      </ul>
+      <p style="margin-top:1em">We make low-fat and gluten-free versions too.</p>
+    </div>
+  </article>
+
+  <div class="small-items">
+    <article id="pies">
+      <span class="num">06</span>
+      <h3>Pies</h3>
+      <p>Made and baked in the shop with local meat. Ribeye steak and ale, with ales from local independent microbreweries that change regularly. Meat and potato with Cheshire lamb. Cheese and onion with Forest of Bowland cheddar. Plus sausage rolls and pork pies seasoned with pepper and sage, which are ideal for lunch or a picnic.</p>
+    </article>
+    <article id="cheese">
+      <span class="num">07</span>
+      <h3>Cheese</h3>
+      <p>The selection changes week to week, but there’s always an award-winning creamy Lancashire from the Forest of Bowland, a crumbly Cheshire and an extra-mature cheddar. For blues we keep Stilton and a creamy Shropshire Blue, with others from Snowdonia, Gloucester, the Isle of Mull and the continent.</p>
+    </article>
+    <article id="charcuterie" style="grid-column:1/-1;border-right:0;padding-right:0">
+      <div class="item" style="border:0;padding:0">
+        <figure class="pair"><img src="img/salami-800.jpg" alt="Sliced Italian salami and cured ham on paper" width="800" height="374" loading="lazy"><img src="img/chorizo-800.jpg" alt="A coil of Pamplona chorizo on butcher’s paper" width="800" height="374" loading="lazy"></figure>
+        <div>
+          <span class="num">08</span>
+          <h3>Charcuterie</h3>
+          <p>Spanish air-dried hams, Pamplona chorizo and hot Italian salami for antipasti or pizza. We make our own pâté and rillettes from our free-range pork, and do the British classics for sandwiches: ox tongue, corned beef, honey roast ham and rare roast beef.</p>
+        </div>
+      </div>
+    </article>
+  </div>
 </div>
 
-<section class="xmas" id="christmas">
-  <div class="wrap inner">
-    <div>
-      <p class="eyebrow" style="color:#f5c869">Christmas <span class="check-note">Details to confirm</span></p>
-      <h2>Order your Christmas meat</h2>
-      <p><span class="check" title="Guess: confirm which Christmas products they offer">Turkeys, rib of beef, gammon, pigs in blankets and stuffing</span>. Order in the shop or by phone. <span class="check" title="Guess: confirm last order date and collection days">Last orders Saturday 20 December, collection 23–24 December.</span></p>
-    </div>
-    <a class="btn btn-light" href="tel:+441614321070">Call to order</a>
-  </div>
-</section>
-
-<section id="meat">
+<section class="press" aria-label="What people say">
   <div class="wrap">
-    <p class="eyebrow">The counter</p>
-    <h2>What we sell</h2>
-    <p style="max-width:40em;color:var(--muted);margin:0">Everything is butchered in the shop from whole carcasses, so we can cut it how you like it. Ask at the counter for anything you don’t see.</p>
-    <div class="products-grid">
-      <article class="card">
-        <div class="icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M6 18c0-7 6-12 13-12 5 0 8 3 8 7 0 7-7 13-14 13-4 0-7-3-7-8z"/><circle cx="20" cy="13" r="3"/></svg></div>
-        <h3>Beef</h3>
-        <p>Native-breed beef from small local farms. <span class="check" title="From a 2019 forum post. Confirm breed and hanging time">Hereford × Aberdeen Angus, hung for 28 days.</span></p>
-        <span class="tag">Steaks · Joints · Mince</span>
-      </article>
-      <article class="card">
-        <div class="icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M8 20c-2-6 2-12 8-12s10 6 8 12c-1 4-5 6-8 6s-7-2-8-6z"/><path d="M11 10c-1-2-1-4 0-5M21 10c1-2 1-4 0-5"/></svg></div>
-        <h3>Lamb &amp; hogget</h3>
-        <p>Spring lamb and older, richer hogget, from <span class="check" title="From a 2019 forum post. Confirm">Cheshire and Lancashire farms.</span></p>
-        <span class="tag">Legs · Shoulders · Chops</span>
-      </article>
-      <article class="card">
-        <div class="icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><ellipse cx="16" cy="17" rx="11" ry="8"/><ellipse cx="16" cy="18" rx="4" ry="3"/><circle cx="14.5" cy="18" r=".6" fill="currentColor"/><circle cx="17.5" cy="18" r=".6" fill="currentColor"/></svg></div>
-        <h3>Pork</h3>
-        <p>Free-range pork <span class="check" title="From a 2019 forum post. Confirm farm and breed">raised on a single Shropshire farm.</span></p>
-        <span class="tag">Belly · Loin · Bacon</span>
-      </article>
-      <article class="card">
-        <div class="icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M10 22c-3-3-3-9 2-12 4-3 10-2 12 2 3 5-1 11-6 12M10 22l-4 5M8 24l-3-1"/></svg></div>
-        <h3>Chicken</h3>
-        <p>Free-range whole birds, breasts, thighs and wings.</p>
-        <span class="tag">Whole · Portions</span>
-      </article>
-      <article class="card">
-        <div class="icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 20c4 4 10 4 14 0s10-4 14 0"/><path d="M5 13c4 4 10 4 14 0s10-4 14 0"/></svg></div>
-        <h3>Sausages &amp; pies</h3>
-        <p>Made with our own meat. <span class="check" title="Guess: confirm whether sausages and pies are made in-house">Handmade in the shop.</span></p>
-        <span class="tag">Bangers · Pies</span>
-      </article>
-      <article class="card">
-        <div class="icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 22l12-12 12 12z"/><circle cx="12" cy="19" r="1.5"/><circle cx="19" cy="18" r="1"/></svg></div>
-        <h3>Cheese &amp; charcuterie</h3>
-        <p>A small, well-chosen selection to go with the meat counter.</p>
-        <span class="tag">Deli</span>
-      </article>
-      <article class="card">
-        <div class="icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M6 20c0-6 5-10 11-10 4 0 9 3 9 8s-4 8-10 8c-6 0-10-2-10-6z"/><path d="M24 12l3-4M8 14l-3-3"/></svg></div>
-        <h3>Game &amp; something different</h3>
-        <p>Less common cuts and meats like wild boar. <span class="check" title="Guess: confirm what's seasonal">Seasonal game when it’s about.</span></p>
-        <span class="tag">Ask at the counter</span>
-      </article>
+    <blockquote>“A true Manchester food hero.”<cite>Joe Otway, chef and co-owner of Higher Ground, on owner Marcus Wilson</cite></blockquote>
+    <div class="notes">
+      <div><b>The Observer, 2024</b>Named in the Observer Food Monthly’s favourite local food shops in the UK, chosen by chefs and food writers. We were the only Greater Manchester shop on the list.</div>
+      <div><b>Manchester Food &amp; Drink Awards, 2023</b>Shortlisted for Food and Drink Retailer of the Year.</div>
+      <div><b>Same cuts, over the counter</b>We supply restaurants across Manchester and the North West, and the cuts they get are the same ones in our window.</div>
     </div>
   </div>
 </section>
 
-<section class="story" id="story">
-  <div class="wrap story-grid">
-    <div>
-      <p class="eyebrow">Our story</p>
-      <h2>Sixty years of doing it the old way</h2>
-      <p>Littlewoods has been on School Lane since 1964, in a building that dates back to 1898. Marcus Wilson worked behind the counter as a teenager and took the shop on <span class="check" title="Press in 2024 said about 20 years ago. Confirm year">around 20 years ago</span>.</p>
-      <p>Not much has changed, and that’s the point. We buy from small local farms, use independent abattoirs and break down whole carcasses in the shop. We still train apprentice butchers here, the way our team learned.</p>
-      <blockquote>“I always say that Dickens would recognise a lot of what we do.”<cite>Marcus Wilson, owner</cite></blockquote>
+<div class="wrap">
+  <div class="duo">
+    <div id="christmas">
+      <h2>Christmas</h2>
+      <p>Free-range cockerels from the Mercer family, plus beef, lamb and pork joints cut to order. Pop in or call <a href="tel:+441614321070">0161 432 1070</a> to order, and we’ll tell you this year’s collection days.</p>
     </div>
-    <ol class="timeline" aria-label="Timeline">
-      <li><b>1898</b>The School Lane building is built.</li>
-      <li><b>1964</b>Littlewoods Butchers opens its doors.</li>
-      <li><b class="check" title="Approximate, from 2024 press">c. 2004</b>Marcus takes over the family shop.</li>
-      <li><b>2023</b>Shortlisted for Food &amp; Drink Retailer of the Year, Manchester Food &amp; Drink Festival Awards.</li>
-      <li><b>2024</b>Named in The Observer’s favourite local food shops in the UK, and the only Greater Manchester pick.</li>
-    </ol>
-  </div>
-</section>
-
-<section id="press">
-  <div class="wrap">
-    <p class="eyebrow">What people say</p>
-    <h2>Trusted by Manchester’s chefs</h2>
-    <div class="press">
-      <div class="press-item"><q>A true Manchester food hero.</q><span>Joe Otway, chef and co-owner of Higher Ground (Michelin Bib Gourmand), on Marcus</span></div>
-      <div class="press-item light"><q>One of the UK’s favourite local food shops.</q><span>The Observer Food Monthly, 2024</span></div>
-      <div class="press-item light"><q><span class="check" style="border:0;background:none" title="Placeholder: swap in a real Google review">Best butchers in Stockport. Worth the trip.</span></q><span class="check" title="Placeholder: swap in a real Google review">Google review placeholder</span></div>
+    <div id="trade">
+      <h2>For restaurants</h2>
+      <p>Because we butcher whole carcasses, we can supply exactly the cuts your menu needs. Marcus also visits kitchens to teach chefs the basics of butchery. <a href="mailto:contact@littlewoodsbutchers.co.uk?subject=Trade%20enquiry">Email us about trade supply</a>.</p>
     </div>
   </div>
-</section>
 
-<section class="trade" id="trade">
-  <div class="wrap trade-grid">
-    <div>
-      <p class="eyebrow">For restaurants</p>
-      <h2>Trade supply</h2>
-      <p>The same cuts we sell over the counter go to some of the best restaurants in Manchester and the North West. Whole-carcass butchery means we can supply exactly the cuts your menu needs.</p>
-      <p>Marcus also visits kitchens to teach chefs the fundamentals of butchery.</p>
-    </div>
-    <div class="panel" style="background:#2e2420;border-color:#3d312b;color:#e9dfcf">
-      <h3 style="color:#fff">Talk to us about supply</h3>
-      <ul><li>Native breeds, fully traceable</li><li>Cut to your spec</li><li><span class="check" title="Guess: confirm delivery area">Delivery across Greater Manchester</span></li></ul>
-      <p style="margin:18px 0 0"><a class="btn btn-light btn-sm" href="mailto:contact@littlewoodsbutchers.co.uk?subject=Trade%20supply%20enquiry">Email a trade enquiry</a></p>
-    </div>
-  </div>
-</section>
-
-<section id="visit">
-  <div class="wrap">
-    <p class="eyebrow">Visit the shop</p>
-    <h2>Find us on School Lane</h2>
+  <section class="visit" id="visit">
+    <h2>Visit &amp; contact</h2>
     <div class="visit-grid">
-      <div class="panel">
-        <h3>Opening hours <span class="check-note" title="Taken from their current site. Confirm still correct">Confirm</span></h3>
-        <table class="hours" id="hoursTable">
-          <tr data-day="1" class="closed"><td>Monday</td><td>Closed</td></tr>
-          <tr data-day="2"><td>Tuesday</td><td>9:00 – 15:00</td></tr>
-          <tr data-day="3"><td>Wednesday</td><td>9:00 – 15:00</td></tr>
-          <tr data-day="4"><td>Thursday</td><td>9:00 – 15:00</td></tr>
-          <tr data-day="5"><td>Friday</td><td>9:00 – 15:00</td></tr>
-          <tr data-day="6"><td>Saturday</td><td>9:00 – 13:00</td></tr>
-          <tr data-day="0" class="closed"><td>Sunday</td><td>Closed</td></tr>
+      <div>
+        <p class="label">Opening times</p>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>Closed</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>9.00–15.00</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>9.00–15.00</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>9.00–15.00</td></tr>
+          <tr data-d="5"><td>Friday</td><td>9.00–15.00</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>9.00–13.00</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
         </table>
       </div>
-      <div class="panel">
-        <h3>Get in touch</h3>
-        <ul class="contact-list">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>5 School Lane<br>Heaton Chapel, Stockport<br>SK4 5DE</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><a href="tel:+441614321070">0161 432 1070</a></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><a href="mailto:contact@littlewoodsbutchers.co.uk">contact@littlewoodsbutchers.co.uk</a></li>
-        </ul>
-        <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/search/?api=1&query=Littlewoods+Butchers+5+School+Lane+Stockport+SK4+5DE" target="_blank" rel="noopener">Get directions</a>
+      <div>
+        <p class="label">Find us</p>
+        <address>Littlewoods Butchers<br>5 School Lane<br>Heaton Chapel<br>Stockport SK4 5DE</address>
+        <p><a href="tel:+441614321070">0161 432 1070</a><br><a href="mailto:contact@littlewoodsbutchers.co.uk">contact@littlewoodsbutchers.co.uk</a></p>
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Littlewoods+Butchers+5+School+Lane+Stockport+SK4+5DE" target="_blank" rel="noopener">Directions</a>
       </div>
-      <iframe class="map" title="Map showing School Lane, Heaton Chapel" loading="lazy"
-        src="https://www.openstreetmap.org/export/embed.html?bbox=-2.1835%2C53.4255%2C-2.1695%2C53.4325&amp;layer=mapnik"></iframe>
+      <div>
+        <p class="label">Send us a message</p>
+        <form id="contact">
+          <label>Name<input name="name" required autocomplete="name"></label>
+          <label>Email<input name="email" type="email" required autocomplete="email"></label>
+          <label>Subject<input name="subject"></label>
+          <label>Message<textarea name="message" rows="4" required></textarea></label>
+          <button class="btn" type="submit" style="cursor:pointer;justify-self:start">Send</button>
+        </form>
+      </div>
     </div>
+  </section>
+
+  <div class="recipes">
+    <span class="label">Need ideas?</span>
+    <a href="https://www.bbcgoodfood.com/recipes" target="_blank" rel="noopener">BBC Good Food</a>
+    <a href="https://www.jamieoliver.com/recipes/" target="_blank" rel="noopener">Jamie Oliver</a>
+    <a href="https://www.olivemagazine.com/recipes/" target="_blank" rel="noopener">Olive Magazine</a>
   </div>
-</section>
+</div>
 </main>
 
 <footer>
   <div class="wrap">
-    <div class="cols">
-      <div>
-        <div class="brand-name" style="color:#fff;font-size:1.5rem">Littlewoods Butchers<small style="color:#e8d6bd">Heaton Chapel · Since 1964</small></div>
-        <p style="max-width:30em">Local, free range, naturally reared, traceable meat, mainly from the Cheshire plains.</p>
-      </div>
-      <div><b style="color:#fff">Shop</b><br>5 School Lane<br>Heaton Chapel, SK4 5DE<br><a href="tel:+441614321070">0161 432 1070</a></div>
-      <div><b style="color:#fff">Follow us</b>
-        <div class="socials">
-          <a href="https://www.instagram.com/littlewoodsbutchers/" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
-          <a href="https://www.facebook.com/LittlewoodsButchersHeatonChapel" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v8h4v-8h3l1-4h-4V8z"/></svg></a>
-          <a href="https://x.com/Littlewoods_HC" aria-label="X (Twitter)"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 3h4.5l4 5.6L17 3h3l-6 7.3L21 21h-4.5l-4.4-6.1L7 21H4l6.6-8z"/></svg></a>
-        </div>
+    <div class="row">
+      <img src="img/logo-white.png" alt="Littlewoods Butchers, Est. 1964" width="957" height="214">
+      <div>5 School Lane, Heaton Chapel<br>Stockport SK4 5DE<br><a href="tel:+441614321070">0161 432 1070</a></div>
+      <div class="social">
+        <a href="https://www.instagram.com/littlewoodsbutchers/">Instagram</a>
+        <a href="https://www.facebook.com/LittlewoodsButchersHeatonChapel">Facebook</a>
+        <a href="https://x.com/Littlewoods_HC">X</a>
       </div>
     </div>
-    <div class="legal">© Littlewoods Butchers. Demo redesign concept prepared for discussion. Content gathered from public sources; dotted items need confirming.</div>
+    <p class="fine">© Littlewoods Butchers. Concept redesign; photographs and product descriptions from littlewoodsbutchers.co.uk.</p>
   </div>
 </footer>
 
-<nav class="action-bar" aria-label="Quick actions">
-  <a class="btn btn-primary" href="tel:+441614321070">Call the shop</a>
-  <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Littlewoods+Butchers+5+School+Lane+Stockport+SK4+5DE" target="_blank" rel="noopener">Directions</a>
+<nav class="callbar" aria-label="Quick actions">
+  <a href="tel:+441614321070">Call the shop</a>
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=Littlewoods+Butchers+5+School+Lane+Stockport+SK4+5DE" target="_blank" rel="noopener">Directions</a>
 </nav>
 
 <script>
 (function(){
-  // Opening hours in minutes, keyed by day (0=Sun). Uses UK time wherever the visitor is.
-  var hours={2:[540,900],3:[540,900],4:[540,900],5:[540,900],6:[540,780]};
-  var parts=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/London',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date());
-  var get=function(t){return (parts.find(function(p){return p.type===t})||{}).value};
-  var day=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(get('weekday'));
-  var mins=parseInt(get('hour'),10)%24*60+parseInt(get('minute'),10);
-  var row=document.querySelector('#hoursTable tr[data-day="'+day+'"]'); if(row) row.classList.add('today');
-  var fmt=function(m){var h=Math.floor(m/60),mm=m%60;return (h>12?h-12:h)+(mm?':'+String(mm).padStart(2,'0'):'')+(h>=12?'pm':'am')};
-  var dot=document.getElementById('openDot'),txt=document.getElementById('openText'),h=hours[day];
-  if(h && mins>=h[0] && mins<h[1]){dot.classList.add('open');txt.textContent='Open now · until '+fmt(h[1]);}
-  else{
-    var d=day,first=true,n;
-    for(var i=0;i<8;i++){n=hours[d]; if(n && !(first && mins>=n[0])) break; d=(d+1)%7; first=false;}
-    var name=(d===day)?'today':(d===(day+1)%7?'tomorrow':['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][d]);
-    dot.classList.add('closed');txt.textContent='Closed now · opens '+name+' at '+fmt(n[0]);
-  }
+  var H={2:[540,900],3:[540,900],4:[540,900],5:[540,900],6:[540,780]};
+  var DAYS=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  var p=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/London',weekday:'long',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date());
+  var g=function(t){for(var i=0;i<p.length;i++)if(p[i].type===t)return p[i].value};
+  var d=DAYS.indexOf(g('weekday')),m=(parseInt(g('hour'),10)%24)*60+parseInt(g('minute'),10);
+  var row=document.querySelector('#hours tr[data-d="'+d+'"]');if(row)row.className='today';
+  var t=function(x){var h=Math.floor(x/60),mm=x%60;return (h>12?h-12:h)+(mm?'.'+('0'+mm).slice(-2):'')+(h>=12?'pm':'am')};
+  var el=document.getElementById('status'),h=H[d];
+  if(h&&m>=h[0]&&m<h[1]){el.className='open';el.textContent='Open now until '+t(h[1]);return}
+  for(var i=0;i<8;i++){var dd=(d+i)%7,n=H[dd];if(n&&!(i===0&&m>=n[0])){el.textContent='Closed now · opens '+(i===0?'today':i===1?'tomorrow':DAYS[dd])+' at '+t(n[0]);return}}
 })();
+document.getElementById('contact').addEventListener('submit',function(e){
+  e.preventDefault();var f=e.target;
+  var body=f.message.value+'\n\n'+f.name.value+' ('+f.email.value+')';
+  location.href='mailto:contact@littlewoodsbutchers.co.uk?subject='+encodeURIComponent(f.subject.value||'Website enquiry')+'&body='+encodeURIComponent(body);
+});
 </script>
 </body>
 </html>
